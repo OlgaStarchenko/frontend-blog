@@ -40,4 +40,8 @@ BFF (Backend for Frontend) - посредник между сервером и �
 
 Photopea: [ссылка](https://www.photopea.com/) аналог фотошопа бесплатный
 
-РыбаТекст: [ссылка](https://fishtext.ru/)
+РыбаТекст: [ссылка](https://fishtext.ru/) или (https://www.denisnekrasov.dev/tools/lorem-ipsum/?utm_source=chatgpt.com)
+
+Lorem Picsum (https://picsum.photos/)- бесплатные картинки с постоянным новым адресом url
+
+Font Awesome - иконочный шрифт (https://fontawesome.ru/)
